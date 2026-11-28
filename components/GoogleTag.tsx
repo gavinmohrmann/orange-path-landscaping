@@ -7,7 +7,12 @@ import { useEffect } from 'react'
 // Account: AW-18410284862 (Orange Path Landscaping)
 export const GADS_ID = 'AW-18410284862'
 export const CONV_FORM = 'AW-18410284862/jN9qCJ6VgLAdEL7O2spE' // "Website quote form"
-export const CONV_CALL = 'AW-18410284862/C-JNCKGVgLAdEL7O2spE' // "Click to call"
+// "Click to call" (AW-18410284862/C-JNCKGVgLAdEL7O2spE) was created as a
+// "Calls from website" action, which needs Google's forwarding-number snippet
+// and never recorded a plain click event. Replaced 11/28/26 by the two
+// click-event actions below.
+export const CONV_TAP = 'AW-18410284862/L1R7CNy9scEdEL7O2spE' // "Website phone tap"
+export const CONV_CALENDLY = 'AW-18410284862/jLVOCNm9scEdEL7O2spE' // "Calendly click"
 
 declare global {
   interface Window {
@@ -23,11 +28,16 @@ export function reportConversion(sendTo: string) {
 }
 
 export default function GoogleTag() {
-  // Fire the click-to-call conversion on any tel: link, site-wide.
+  // Site-wide: a tap on any phone (tel:/sms:) link fires "Website phone tap";
+  // a click on any Calendly booking link fires "Calendly click".
   useEffect(() => {
     function onClick(e: MouseEvent) {
-      const a = (e.target as HTMLElement | null)?.closest?.('a[href^="tel:"]')
-      if (a) reportConversion(CONV_CALL)
+      const el = e.target as HTMLElement | null
+      if (el?.closest?.('a[href^="tel:"], a[href^="sms:"]')) {
+        reportConversion(CONV_TAP)
+      } else if (el?.closest?.('a[href*="calendly.com"]')) {
+        reportConversion(CONV_CALENDLY)
+      }
     }
     document.addEventListener('click', onClick)
     return () => document.removeEventListener('click', onClick)
