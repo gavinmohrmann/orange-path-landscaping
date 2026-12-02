@@ -39,9 +39,9 @@ const work = [
 
 const projects = [
   { f: 'hardscape-after.png', t: 'Church courtyard labyrinth, San Juan Capistrano', d: 'Two-tone paver labyrinth, every radius paver cut individually.' },
+  { f: 'capo-leisure-concrete-1-finished.jpg', t: 'Exposed aggregate concrete, San Juan Capistrano', d: 'Seeded exposed-aggregate slab, poured in a day and washed back by hand to reveal the stone.' },
   { f: 'sand-point-built-detail.jpg', t: 'Paver driveway & entry, Dana Point', d: 'Full driveway approach and wide entry steps over compacted base.' },
   { f: 'paver-patio.jpg', t: 'Backyard paver patio', d: '200 sq ft random-pattern patio, tight joints, seamless to the house.' },
-  { f: 'hardscape-detail.png', t: 'Labyrinth centerpiece', d: 'Curved paver work has nowhere to hide. This is what careful cutting looks like.' },
 ]
 
 const steps = [
@@ -167,7 +167,7 @@ export default function HardscapePage() {
           <div className="flex flex-wrap items-end justify-between gap-6 mb-12">
             <div>
               <p className="section-label mb-4">Recent hardscape</p>
-              <h2 className="font-serif text-green-900 text-4xl md:text-5xl">Built, not rendered</h2>
+              <h2 className="font-serif text-green-900 text-4xl md:text-5xl">Recent projects</h2>
             </div>
             <Link href="/work" className="text-sm tracking-widest uppercase text-green-900 hover:text-orange-brand transition-colors">See all work →</Link>
           </div>
