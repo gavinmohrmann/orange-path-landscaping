@@ -39,9 +39,9 @@ const work = [
 
 const projects = [
   { f: 'hardscape-after.png', t: 'Church courtyard labyrinth, San Juan Capistrano', d: 'Two-tone paver labyrinth, every radius paver cut individually.' },
+  { f: 'guerrero-wall-1-finished.jpg', t: 'Two-tier retaining wall, San Juan Capistrano', d: 'Plantable block wall in two tiers with railroad-tie stairs, replacing a failing tie wall.' },
   { f: 'capo-leisure-concrete-1-finished.jpg', t: 'Exposed aggregate concrete, San Juan Capistrano', d: 'Seeded exposed-aggregate slab, poured in a day and washed back by hand to reveal the stone.' },
   { f: 'sand-point-built-detail.jpg', t: 'Paver driveway & entry, Dana Point', d: 'Full driveway approach and wide entry steps over compacted base.' },
-  { f: 'paver-patio.jpg', t: 'Backyard paver patio', d: '200 sq ft random-pattern patio, tight joints, seamless to the house.' },
 ]
 
 const steps = [

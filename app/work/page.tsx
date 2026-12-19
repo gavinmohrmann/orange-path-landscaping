@@ -13,6 +13,27 @@ export const metadata: Metadata = {
 
 const projects = [
   {
+    id: 17,
+    title: 'Two-Tier Plantable Retaining Wall',
+    location: 'San Juan Capistrano, CA',
+    category: 'Completed Build — Retaining Wall',
+    description: 'A failing railroad-tie wall at the base of a backyard slope, replaced with two tiers of plantable Verdura block, each roughly 80 feet long. We removed the old wall, cut and terraced the slope, and set each tier on a compacted base, curving the block into the stair openings. The stairs are built from the salvaged ties, pinned with rebar. Drip irrigation runs on both tiers, with a filter and flush valve, so the terraces and the pockets in the wall face are ready to plant. Built in ten working days. Open the photo to see the stairs and the block up close.',
+    images: [
+      '/images/projects/guerrero-wall-1-finished.jpg',
+      '/images/projects/guerrero-wall-2-wide-steps.jpg',
+      '/images/projects/guerrero-wall-3-steps.jpg',
+      '/images/projects/guerrero-wall-4-block-detail.jpg',
+    ],
+    alts: [
+      'Finished two-tier plantable retaining wall at the base of a backyard slope, San Juan Capistrano CA',
+      'Two-tier Verdura block retaining wall with railroad-tie stairs, San Juan Capistrano CA',
+      'Railroad-tie stairs through the two-tier retaining wall, block curved into the stair opening, San Juan Capistrano CA',
+      'Close-up of plantable Verdura retaining wall block with drip irrigation on the terrace, San Juan Capistrano CA',
+    ],
+    featured: true,
+    gallery: true,
+  },
+  {
     id: 16,
     title: 'Exposed Aggregate Concrete at Capo Leisure House',
     location: 'River Street Marketplace, San Juan Capistrano, CA',
