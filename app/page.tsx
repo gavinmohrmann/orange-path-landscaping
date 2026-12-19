@@ -21,11 +21,11 @@ const featuredProjects = [
     alt: 'Completed hardscape and labyrinth courtyard at Del Obispo St, San Juan Capistrano CA',
   },
   {
-    title: 'Keystone Retaining Wall',
-    subtitle: 'Curved Wall Installation',
+    title: 'Two-Tier Retaining Wall',
+    subtitle: 'San Juan Capistrano, CA — Plantable Block Wall & Stairs',
     tag: 'Completed Build',
-    image: '/images/projects/retaining-wall-curved.png',
-    alt: 'Curved keystone retaining wall installation by Orange Path Landscaping, Orange County CA',
+    image: '/images/projects/guerrero-wall-1-finished.jpg',
+    alt: 'Two-tier plantable retaining wall built by Orange Path Landscaping at the base of a backyard slope, San Juan Capistrano CA',
   },
   {
     title: 'Trex Stage & Deck',
