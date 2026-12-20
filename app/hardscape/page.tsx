@@ -137,32 +137,8 @@ export default function HardscapePage() {
         </div>
       </section>
 
-      {/* What we build */}
-      <section className="bg-white py-20 md:py-28">
-        <div className="max-w-7xl mx-auto px-6">
-          <p className="section-label mb-4">What we build</p>
-          <h2 className="font-serif text-green-900 text-4xl md:text-5xl mb-12 max-w-2xl">The base is the job. The surface is what you see.</h2>
-          <div className="grid md:grid-cols-3 gap-8">
-            {work.map((w) => (
-              <div key={w.title} className="bg-cream p-8">
-                <div className="flex items-baseline justify-between gap-4 mb-3">
-                  <h3 className="font-serif text-green-900 text-2xl">{w.title}</h3>
-                </div>
-                <p className="text-orange-brand text-sm mb-4">{w.price}</p>
-                <p className="text-stone-500 leading-relaxed mb-5">{w.d}</p>
-                <ul className="space-y-2 text-stone-600 text-sm">
-                  {w.bullets.map((b) => (
-                    <li key={b} className="flex gap-2"><span className="text-orange-brand">✓</span><span>{b}</span></li>
-                  ))}
-                </ul>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
       {/* Projects */}
-      <section className="bg-cream py-20 md:py-28">
+      <section className="bg-white py-20 md:py-28">
         <div className="max-w-7xl mx-auto px-6">
           <div className="flex flex-wrap items-end justify-between gap-6 mb-12">
             <div>
@@ -182,6 +158,30 @@ export default function HardscapePage() {
                   <p className="text-stone-500 text-sm">{p.d}</p>
                 </figcaption>
               </figure>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* What we build */}
+      <section className="bg-cream py-20 md:py-28">
+        <div className="max-w-7xl mx-auto px-6">
+          <p className="section-label mb-4">What we build</p>
+          <h2 className="font-serif text-green-900 text-4xl md:text-5xl mb-12 max-w-2xl">The base is the job. The surface is what you see.</h2>
+          <div className="grid md:grid-cols-3 gap-8">
+            {work.map((w) => (
+              <div key={w.title} className="bg-white p-8">
+                <div className="flex items-baseline justify-between gap-4 mb-3">
+                  <h3 className="font-serif text-green-900 text-2xl">{w.title}</h3>
+                </div>
+                <p className="text-orange-brand text-sm mb-4">{w.price}</p>
+                <p className="text-stone-500 leading-relaxed mb-5">{w.d}</p>
+                <ul className="space-y-2 text-stone-600 text-sm">
+                  {w.bullets.map((b) => (
+                    <li key={b} className="flex gap-2"><span className="text-orange-brand">✓</span><span>{b}</span></li>
+                  ))}
+                </ul>
+              </div>
             ))}
           </div>
         </div>
