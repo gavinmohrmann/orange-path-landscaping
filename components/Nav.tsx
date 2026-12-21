@@ -48,7 +48,7 @@ export default function Nav() {
         }`}
       >
         <div className="max-w-7xl mx-auto px-6 flex items-center justify-between">
-          <Link href="/" className="flex items-center gap-3 shrink-0">
+          <Link href="/" className="flex items-center gap-3 shrink min-w-0">
             <Image
               src="/images/logo-icon.png"
               alt="Orange Path Landscaping"
@@ -87,6 +87,15 @@ export default function Nav() {
               (949) 371-6356
             </a>
           </nav>
+
+          {/* Mobile: tap-to-call button, always visible */}
+          <a
+            href="tel:9493716356"
+            className="md:hidden ml-auto mr-2 bg-orange-brand text-white text-xs font-medium tracking-widest uppercase px-3 py-2 whitespace-nowrap shrink-0"
+            aria-label="Call Orange Path Landscaping"
+          >
+            Call
+          </a>
 
           {/* Mobile menu button */}
           <button

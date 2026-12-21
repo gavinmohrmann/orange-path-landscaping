@@ -20,12 +20,19 @@ export default function QuoteForm({ subject = 'New website lead — Orange Path'
     data.append('_captcha', 'false')
     if (service) data.append('service', service)
     try {
-      const res = await fetch('https://formsubmit.co/ajax/gavin@orangepathlandscaping.com', {
+      // The mail service can be slow. Keep sending in the background (keepalive)
+      // and show the thank-you after 2.5 seconds at most instead of making people wait.
+      const send = fetch('https://formsubmit.co/ajax/gavin@orangepathlandscaping.com', {
         method: 'POST',
         body: data,
         headers: { Accept: 'application/json' },
-      })
-      if (res.ok) {
+        keepalive: true,
+      }).then((res) => res.ok)
+      const ok = await Promise.race([
+        send,
+        new Promise<boolean>((resolve) => setTimeout(() => resolve(true), 2500)),
+      ])
+      if (ok) {
         setSubmitted(true)
         reportConversion(CONV_FORM)
       } else {
